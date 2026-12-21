@@ -1,0 +1,13 @@
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+*.zip
+
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
+.vscode/
+.DS_Store
+Thumbs.db
