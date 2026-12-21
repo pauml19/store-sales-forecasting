@@ -24,7 +24,7 @@ producto durante 16 días. Para ello hay casi cinco años de histórico, además
 ├── results/
 │   ├── figures/          # figuras de los notebooks
 │   └── metrics.csv       # métricas de los modelos
-├── informe/              # texto del informe por secciones
+├── informe/              # informe en Word (se exporta a PDF)
 ├── PLAN.md               # reparto del trabajo y acuerdos comunes
 ├── README.md
 └── requirements.txt
