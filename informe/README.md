@@ -1,6 +1,7 @@
 # Informe
 
 El informe está en `Informe_ML_challenge.docx`. Ya tiene la portada, las secciones 1, 2 y 7 y cuatro figuras.
+`Informe_ML_challenge.pdf` es la versión actual exportada; cuando el informe esté completo, se sustituye por el PDF final.
 Las secciones 3 a 6 tienen un texto gris con lo que hay que poner en cada una; se borra al escribirlas.
 
 | Sección | Parte | Estado |
