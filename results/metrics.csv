@@ -1,0 +1,25 @@
+notebook,modelo,corte,RMSLE,RMSE,MAE
+02_preprocesado_modelos,Baseline,CV 1,0.5236,294.89753,77.34484
+02_preprocesado_modelos,Ridge,CV 1,0.41934,271.06238,77.6505
+02_preprocesado_modelos,Random Forest,CV 1,0.39714,207.16533,50.31309
+02_preprocesado_modelos,Boosting,CV 1,0.3848,222.04731,53.86119
+02_preprocesado_modelos,Baseline,CV 2,0.51762,319.91016,78.8244
+02_preprocesado_modelos,Ridge,CV 2,0.4046,296.12067,82.30529
+02_preprocesado_modelos,Random Forest,CV 2,0.38173,193.34111,49.83413
+02_preprocesado_modelos,Boosting,CV 2,0.38391,211.91617,52.12316
+02_preprocesado_modelos,Baseline,CV 3,0.52117,266.72128,67.29418
+02_preprocesado_modelos,Ridge,CV 3,0.42248,273.32709,76.67869
+02_preprocesado_modelos,Random Forest,CV 3,0.41088,221.37261,60.41192
+02_preprocesado_modelos,Boosting,CV 3,0.40285,227.055,59.90583
+02_preprocesado_modelos,Baseline,holdout,0.61704,348.38175,96.53539
+02_preprocesado_modelos,Ridge,holdout,0.50509,272.71379,82.45156
+02_preprocesado_modelos,Random Forest,holdout,0.42144,233.71125,65.27544
+02_preprocesado_modelos,Boosting,holdout,0.40944,220.06479,63.14366
+02_preprocesado_modelos,Boosting sin grupo_tienda,CV 1,0.38594,225.12463,54.69384
+02_preprocesado_modelos,Boosting sin petróleo,CV 1,0.38436,218.7749,52.51111
+02_preprocesado_modelos,Boosting sin grupo_tienda,CV 2,0.38397,212.53687,52.08346
+02_preprocesado_modelos,Boosting sin petróleo,CV 2,0.38371,212.93731,52.18438
+02_preprocesado_modelos,Boosting sin grupo_tienda,CV 3,0.40372,226.63431,59.79145
+02_preprocesado_modelos,Boosting sin petróleo,CV 3,0.40606,230.89575,60.52644
+02_preprocesado_modelos,Boosting sin grupo_tienda,holdout,0.40944,220.06479,63.14366
+02_preprocesado_modelos,Boosting sin petróleo,holdout,0.41309,214.76536,62.33835

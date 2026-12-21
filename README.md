@@ -25,6 +25,7 @@ producto durante 16 días. Para ello hay casi cinco años de histórico, además
 │   ├── figures/          # figuras de los notebooks
 │   └── metrics.csv       # métricas de los modelos
 ├── informe/              # informe en Word (se exporta a PDF)
+├── docs/                 # enunciado de la actividad
 ├── PLAN.md               # reparto del trabajo y acuerdos comunes
 ├── README.md
 └── requirements.txt
@@ -59,7 +60,17 @@ Ver [`notebooks/01_eda.ipynb`](notebooks/01_eda.ipynb).
 
 ## Resultados
 
-*Pendiente de la Parte 3: tabla de modelos con RMSLE, RMSE y MAE en el holdout y puntuación en Kaggle.*
+Comparación de la Parte 2, con hiperparámetros sin ajustar ([`notebooks/02_preprocesado_modelos.ipynb`](notebooks/02_preprocesado_modelos.ipynb)).
+La validación cruzada son tres bloques de 16 días y el *holdout*, los últimos 16 días de `train`.
+
+| Modelo | RMSLE medio en CV | RMSLE holdout | RMSE holdout | MAE holdout |
+|---|---|---|---|---|
+| Baseline (repetir la última semana) | 0,521 | 0,617 | 348,4 | 96,5 |
+| Ridge | 0,415 | 0,505 | 272,7 | 82,5 |
+| Random Forest | 0,397 | 0,421 | 233,7 | 65,3 |
+| **Boosting** | **0,391** | **0,409** | **220,1** | **63,1** |
+
+*Pendiente de la Parte 3: modelo optimizado y puntuación en Kaggle.*
 
 ## Equipo
 

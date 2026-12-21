@@ -63,18 +63,18 @@ Cada uno escribe su línea. Además, el README del repo lleva una tabla con qui�
 |---|---|---|---|
 | a. Objetivo, tipo de problema, supuestos y riesgos | `01_eda`, sección a; informe 1 | 1 | Hecho |
 | b. Estadísticos, distribuciones, correlaciones, outliers, gráficos, hipótesis | `01_eda`, sección b; informe 2 | 1 | Hecho |
-| c. Limpieza (nulos, duplicados, incoherencias) | Detectado en `01_eda`, se aplica en `02` | 1 y 2 | Pendiente en `02` |
-| c. Escalado y codificación de categóricas, con justificación | `02` | 2 | Pendiente |
-| d. Al menos un modelo justificado y entrenado | `02` | 2 | Pendiente |
-| d. Comparativa de modelos (valorado) | `02` | 2 | Pendiente |
-| d. Supervisado + no supervisado (valorado) | KMeans de tiendas en `02` | 2 | Pendiente |
+| c. Limpieza (nulos, duplicados, incoherencias) | Detectado en `01_eda`, se aplica en `02` | 1 y 2 | Hecho |
+| c. Escalado y codificación de categóricas, con justificación | `02` | 2 | Hecho |
+| d. Al menos un modelo justificado y entrenado | `02` | 2 | Hecho |
+| d. Comparativa de modelos (valorado) | `02` | 2 | Hecho |
+| d. Supervisado + no supervisado (valorado) | KMeans de tiendas en `02` | 2 | Hecho |
 | e. Búsqueda de hiperparámetros, validación cruzada, control del sobreajuste | `03` | 3 | Pendiente |
 | f. Métricas, análisis de resultados, interpretación de errores, gráficos | `03` (y gráfico de grupos en `02`) | 3 | Pendiente |
 | g. Qué funciona, limitaciones y mejoras | `03`; informe 6 | 3 | Pendiente |
 | Repo con `data/`, `notebooks/`, `results/`, `README.md`, `requirements.txt` | Raíz del repo | 1 | Hecho |
-| Código ejecutable, ordenado, con semillas | Todos los notebooks | Todas | Hecho en `01` |
-| `results/metrics.csv` con las métricas | `02` y `03` | 2 y 3 | Pendiente |
-| Informe PDF de 8-12 páginas, sin código, 7 secciones | `informe/Informe_ML_challenge.docx` | Todas | 1, 2 y 7 hechas |
+| Código ejecutable, ordenado, con semillas | Todos los notebooks | Todas | Hecho en `01` y `02` |
+| `results/metrics.csv` con las métricas | `02` y `03` | 2 y 3 | Hecho en `02` |
+| Informe PDF de 8-12 páginas, sin código, 7 secciones | `informe/Informe_ML_challenge.docx` | Todas | 1, 2, 3, 4 y 7 hechas |
 | Enlace al repo público en el PDF | Informe 1 | 1 y 3 | Hecho (cambiarlo si se usa un fork) |
 | Envío a Kaggle (valorado) | `03` | 3 | Pendiente |
 | Subida a Canvas | | 3 | Pendiente |
