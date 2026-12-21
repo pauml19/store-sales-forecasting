@@ -68,14 +68,14 @@ Cada uno escribe su línea. Además, el README del repo lleva una tabla con qui�
 | d. Al menos un modelo justificado y entrenado | `02` | 2 | Hecho |
 | d. Comparativa de modelos (valorado) | `02` | 2 | Hecho |
 | d. Supervisado + no supervisado (valorado) | KMeans de tiendas en `02` | 2 | Hecho |
-| e. Búsqueda de hiperparámetros, validación cruzada, control del sobreajuste | `03` | 3 | Pendiente |
-| f. Métricas, análisis de resultados, interpretación de errores, gráficos | `03` (y gráfico de grupos en `02`) | 3 | Pendiente |
-| g. Qué funciona, limitaciones y mejoras | `03`; informe 6 | 3 | Pendiente |
+| e. Búsqueda de hiperparámetros, validación cruzada, control del sobreajuste | `03` | 3 | Hecho |
+| f. Métricas, análisis de resultados, interpretación de errores, gráficos | `03` (y gráfico de grupos en `02`) | 3 | Hecho |
+| g. Qué funciona, limitaciones y mejoras | `03`; informe 6 | 3 | Hecho |
 | Repo con `data/`, `notebooks/`, `results/`, `README.md`, `requirements.txt` | Raíz del repo | 1 | Hecho |
-| Código ejecutable, ordenado, con semillas | Todos los notebooks | Todas | Hecho en `01` y `02` |
+| Código ejecutable, ordenado, con semillas | Todos los notebooks | Todas | Hecho|
 | `results/metrics.csv` con las métricas | `02` y `03` | 2 y 3 | Hecho en `02` |
-| Informe PDF de 8-12 páginas, sin código, 7 secciones | `informe/Informe_ML_challenge.docx` | Todas | 1, 2, 3, 4 y 7 hechas |
-| Enlace al repo público en el PDF | Informe 1 | 1 y 3 | Hecho (cambiarlo si se usa un fork) |
+| Informe PDF de 8-12 páginas, sin código, 7 secciones | `informe/Informe_ML_challenge.docx` | Todas | Hechas |
+| Enlace al repo público en el PDF | Informe 1 | 1 y 3 | Hecho |
 | Envío a Kaggle (valorado) | `03` | 3 | Pendiente |
 | Subida a Canvas | | 3 | Pendiente |
 
