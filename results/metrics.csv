@@ -23,3 +23,7 @@ notebook,modelo,corte,RMSLE,RMSE,MAE
 02_preprocesado_modelos,Boosting sin petróleo,CV 3,0.40606,230.89575,60.52644
 02_preprocesado_modelos,Boosting sin grupo_tienda,holdout,0.40944,220.06479,63.14366
 02_preprocesado_modelos,Boosting sin petróleo,holdout,0.41309,214.76536,62.33835
+03_optimizacion_evaluacion,Boosting optimizado,CV 1,0.38851,220.01521,53.42995
+03_optimizacion_evaluacion,Boosting optimizado,CV 2,0.37898,216.88439,54.12729
+03_optimizacion_evaluacion,Boosting optimizado,CV 3,0.40132,236.70125,62.72215
+03_optimizacion_evaluacion,Boosting optimizado,holdout,0.40159,228.55616,65.31094
