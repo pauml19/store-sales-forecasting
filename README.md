@@ -24,7 +24,7 @@ producto durante 16 días. Para ello hay casi cinco años de histórico, además
 ├── results/
 │   ├── figures/          # figuras de los notebooks
 │   └── metrics.csv       # métricas de los modelos
-├── informe/              # informe en Word (se exporta a PDF)
+├── informe/              # informe final en PDF
 ├── docs/                 # enunciado de la actividad
 ├── PLAN.md               # reparto del trabajo y acuerdos comunes
 ├── README.md
@@ -70,7 +70,7 @@ La validación cruzada son tres bloques de 16 días y el *holdout*, los últimos
 | Random Forest | 0,397 | 0,421 | 233,7 | 65,3 |
 | **Boosting** | **0,391** | **0,409** | **220,1** | **63,1** |
 
-*Pendiente de la Parte 3: modelo optimizado y puntuación en Kaggle.*
+Modelo optimizado de la Parte 3 ([`notebooks/03_optimizacion_evaluacion.ipynb`](notebooks/03_optimizacion_evaluacion.ipynb)): RMSLE de 0,390 en CV y 0,402 en el *holdout*, con RMSE de 228,6 y MAE de 65,3. Puntuación en Kaggle: 0,437.
 
 ## Equipo
 

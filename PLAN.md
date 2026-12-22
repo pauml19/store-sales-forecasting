@@ -74,9 +74,9 @@ Cada uno escribe su línea. Además, el README del repo lleva una tabla con qui�
 | Repo con `data/`, `notebooks/`, `results/`, `README.md`, `requirements.txt` | Raíz del repo | 1 | Hecho |
 | Código ejecutable, ordenado, con semillas | Todos los notebooks | Todas | Hecho|
 | `results/metrics.csv` con las métricas | `02` y `03` | 2 y 3 | Hecho en `02` |
-| Informe PDF de 8-12 páginas, sin código, 7 secciones | `informe/Informe_ML_challenge.docx` | Todas | Hechas |
+| Informe PDF de 8-12 páginas, sin código, 7 secciones | `informe/Informe_ML_challenge_Final.pdf` | Todas | Hechas |
 | Enlace al repo público en el PDF | Informe 1 | 1 y 3 | Hecho |
-| Envío a Kaggle (valorado) | `03` | 3 | Pendiente |
+| Envío a Kaggle (valorado) | `03` | 3 | Hecho (0,437) |
 | Subida a Canvas | | 3 | Pendiente |
 
 Si al final se trabaja en un fork, hay que cambiar el enlace del repo en la portada del informe y en el README
